@@ -1,0 +1,40 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Backend database and uploaded files
+*.db
+*.sqlite
+*.sqlite3
+backend.app/storage/
+backend.app/backups/
+backend.app/venv/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# All backup folders
+**/backups/
+
+# Old backend folder - use backend.app instead
+/backend/
