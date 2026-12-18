@@ -36,5 +36,6 @@ Thumbs.db
 # All backup folders
 **/backups/
 
-# Old backend folder - use backend.app instead
-/backend/
+.env
+.env.example
+liblink.db
