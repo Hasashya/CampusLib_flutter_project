@@ -1,0 +1,8 @@
+Campus Lib
+
+The library of Islamic Call University, in every student's pocket.
+
+
+Campus Lib is a mobile library management application built for Islamic Call University College. Students can sign in with their university accounts, search the library catalogue, check copy availability, request or cancel book requests, and view their borrowing history and due dates.
+
+Librarians can manage books and categories, approve loan requests, record returns, and monitor active or overdue loans, all backed by a shared relational database and REST API.
